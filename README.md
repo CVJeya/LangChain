@@ -10,3 +10,13 @@ pip install -r requirements.txt
 python -m pip install langchain-groq   
 python -m pip install python-dotenv     
 
+Sample .env
+
+HF_TOKEN = "hf_"
+LANGCHAIN_API_KEY = "lsv2_pt_"
+LANGCHAIN_PROJECT="Workspace 1"
+GROQ_API_KEY="gsk_"
+PINECONE_API_KEY="pcsk_"
+WEAVIATE_API_KEY="b2V"
+TAVILY_API_KEY="tvly-"
+PINECONE_ENV = "https://ragi-.pinecone.io"
